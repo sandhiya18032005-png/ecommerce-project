@@ -1,0 +1,25 @@
+    
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    background: #f4f6f9;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.appointment-box {
+    width: 100%;
+    max-width: 500px;
+}
+.card {
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.title {
+    font-weight: 600;
+    color: #0d6efd;
+}

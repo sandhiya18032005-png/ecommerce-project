@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablet Cart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="./cart.css">
+</head>
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold text-success" href="#">
+      <span class="me-1">💊</span> MediCare
+    </a>
+
+    <!-- Mobile toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navBar">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="./index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="./tablet.html">Medicines</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="./contact.html">Contact</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="./wishlist.html">Wishlist</a>
+        </li>
+
+        <li class="nav-item ms-lg-3">
+          <a href="./cart.html">
+            <button class="btn btn-success px-4">Cart 🛒  <span id="count">0</span></button>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <!-- cart page -->
+
+  <div id="container0">
+  <h2 style="font-family: monotype corsiva; font-weight: 700;"> My Cart </h2><br>
+<table>
+  <thead class="r">
+    <th class="image">Product</th>
+    <th class="name">Title</th>
+    <th class="price">price</th>
+    <th class="amount">Quantity</th>
+    <th class="pricesubtotal">Sub Total</th>
+    <th class="amount">Remove</th>
+  </thead>
+    <tbody id="cart">
+      
+    </tbody>
+ 
+</table>
+
+<table class="cart-total">
+  <tr>
+    <td>Subtotal</td>
+    <td><span id="subtotal">0</span></td>
+  </tr>
+  <tr>
+    <td>Tax (18%)</td>
+    <td><span id="tax">0</span></td>
+  </tr>
+  <tr class="grand">
+    <td>Total</td>
+    <td><span id="total">0</span></td>
+  </tr>
+</table>
+
+
+  <div id="checkout">Checkout<span> &rarr;</span></div>
+</div>
+
+
+
+
+
+<footer class="footer mt-5 pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-success">MediCare</h5>
+        <p class="text-muted">
+          Trusted online pharmacy delivering genuine medicines across India.
+        </p>
+      </div>
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Support</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Shipping</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Contact</h6>
+        <p class="text-muted mb-1">📞 +91 98765 43210</p>
+        <p class="text-muted">📧 support@medicare.com</p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <p class="text-center text-muted mb-0">
+      © 2025 MediCare. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+    <script src="./cart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

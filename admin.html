@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+
+        <!-- navbar -->
+
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="./index.html">
+      <img src="./logo.png" id="img">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0" id="line">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="./about.html">About Us</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Services
+          </a>
+          <ul class="dropdown-menu" id="menu1">
+            <li><a class="dropdown-item" href="#">Doctor Consultation</a></li>
+            <li><a class="dropdown-item" href="#">Skilled Nursing Facilities</a></li>
+            <li><a class="dropdown-item" href="#">Nursing Services</a></li>
+            <li><a class="dropdown-item" href="#">Trained Attendant Services</a></li>
+            <li><a class="dropdown-item" href="#">Elder Care Services</a></li>
+            <li><a class="dropdown-item" href="#">palliative Care Services</a></li>
+            <li><a class="dropdown-item" href="#">Geriatric Services</a></li>
+            <li><a class="dropdown-item" href="#">Telemedicine</a></li>
+            <li><a class="dropdown-item" href="#">Nursing Procedure at Home</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Arrow Multispeciality Hospital
+          </a>
+          <ul class="dropdown-menu" id="menu1">
+            <li><a class="dropdown-item" href="./medical.html">Hernia Surgery Camp</a></li>
+            <li><a class="dropdown-item" href="#">Pilonidal sinus surgery</a></li>
+            <li><a class="dropdown-item" href="#">Piles</a></li>
+            <li><a class="dropdown-item" href="#">Perianal Abscess</a></li>
+            <li><a class="dropdown-item" href="#">Fistula</a></li>
+            <li><a class="dropdown-item" href="#">Fissure</a></li>
+            <li><a class="dropdown-item" href="#">Cholecystitis</a></li>
+            <li><a class="dropdown-item" href="#">appendicitis</a></li>
+            <li><a class="dropdown-item" href="#">Hypertension</a></li>
+            <li><a class="dropdown-item" href="#">Diabetes</a></li>
+            <li><a class="dropdown-item" href="#">Dementia</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="./medical.html" data-bs-toggle="dropdown">
+            Medical Camps
+          </a>
+          <ul class="dropdown-menu" id="menu1">
+            <li><a class="dropdown-item" href="./tablet.html">Medicines</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="./contact.html">Contact Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Admin</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="./appointment.html">
+            <button type="button" id="btn">Book an Appointment</button>
+          </a>
+        </li>
+        <li class="nav-item d-flex align-items-center" id="icon">
+          <i class="fa-solid fa-phone me-2"></i>
+          <div>
+            <h6>8754010499</h6>
+            <h6>8754010488</h6>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    
+<div id="admin2">
+      <div class="wrapper">
+        <form autocomplete="off">
+
+            <h1>Login</h1>
+
+            <div class="input-box">
+                <input type="text" id="username" placeholder="Username" autocomplete="off">
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" id="password" placeholder="Password" autocomplete="off">
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+
+            <div class="remember-forget">
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" id="loginBtn" class="btn">Login</button>
+
+        </form>
+
+    </div>
+</div>
+
+
+
+
+<!-- footer -->
+
+
+<footer class="footer-section">
+    <div class="container footer-container">
+        <div class="row gy-4">
+
+            <!-- Column 1 -->
+            <div class="col-md-6 col-lg-4">
+                <img src="https://www.inhousemedicare.com/wp-content/uploads/2022/06/Inhouse-Medicare-footer-logo.png"
+                     alt="Inhouse Medicare" class="footer-logo mb-3">
+
+                <p id="a7">
+                    Inhouse Medicare is the most trusted and leading provider of home healthcare services
+                    to people of all ages in Coimbatore. We provide timely, high-quality medical care
+                    right at your front door.
+                </p>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="col-md-6 col-lg-4">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home |</a></li>
+                    <li><a href="#">About Us |</a></li>
+                    <li><a href="#">Gallery |</a></li>
+                    <li><a href="#">Blogs |</a></li>
+                    <li><a href="#">Contact Us |</a></li>
+                </ul>
+
+                <h3 class="mt-4">Services</h3>
+                <ul class="footer-links" id="a5">
+                    <li><a href="#">Doctor Consultation</a></li>
+                    <li><a href="#">Skilled Nursing</a></li>
+                    <li><a href="#">Elder Care</a></li>
+                    <li><a href="#">Physiotherapy</a></li>
+                    <li><a href="#">Laboratory Services</a></li>
+                </ul>
+
+                <div class="social-icons mt-3">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="col-md-6 col-lg-4">
+                <h3>Contact Us</h3>
+
+                <h4>Address</h4>
+                <p>
+                    <strong id="a1">Inhouse Medicare</strong><br><br>
+                    <a href="#">123, Kalidas Road, Ramar Nagar, Ramanathapuram 
+                       Coimbatore – 641009</a>
+                </p>
+
+                <h4>Call Us</h4>
+                <p>
+                    <a href="tel:9489332220">9489332220</a> /
+                    <a href="tel:04224332220">0422 - 4332220</a>
+                </p>
+                
+                <h5>Arrow Multispeciality Hospital</h5>
+                <p>
+                  <a href="tel:9952408855">+91 99524 08855</a>
+                </p>
+                <h4>Mail</h4>
+                <p>
+                    <a href="mailto:info@inhousemedicare.com">info@inhousemedicare.com</a>
+                </p>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+<section class="copyright-section">
+    <div class="container copyright-container">
+        <div class="row align-items-center gy-3">
+
+            <!-- Left -->
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0"><strong>© 2026 All Rights Reserved.</strong></p>
+            </div>
+
+            <!-- Right -->
+            <div class="col-md-6 d-flex justify-content-center justify-content-md-end align-items-center gap-2">
+                <p class="mb-0"><strong>Powered by</strong></p>
+                <a href="https://bcchealthcarebranding.com/" target="_blank" rel="nofollow">
+                    <img src="https://www.inhousemedicare.com/wp-content/uploads/2022/06/logo-new-white-5-1.png"
+                         alt="Powered by BCC"
+                         class="powered-logo">
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<a href="#top" id="backToTopBtn" title="Go to top">↑</a>
+
+
+    <script src="./admin.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
